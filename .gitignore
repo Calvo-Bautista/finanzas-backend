@@ -1,0 +1,17 @@
+# Dependencias (son muy pesadas y se instalan solas con npm install)
+node_modules/
+
+# Variables de entorno (¡SEGURIDAD! Contiene tus claves privadas)
+.env
+
+# Archivos de sistema operativo (basura)
+.DS_Store
+Thumbs.db
+
+# Logs de errores
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+#Readme
+README.md
